@@ -1,2 +1,3 @@
 ## 'hello git ! '
-## modified
+## welcome to git mastering
+## this chnage is from my frnds branch
